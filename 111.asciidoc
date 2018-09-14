@@ -1,0 +1,26 @@
+using System;
+
+namespace ConsoleApp3
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Введите фразу");
+            var name = Console.ReadLine();
+            int len = name.Length;
+            var rez = new char[len];
+            int p = 0;
+
+            for (int i = len-1; i >= 0; i--)
+            {
+                rez[p] = name[i];
+                p++;
+            }
+        Console.WriteLine(rez);
+        Console.Write("Жми, чтобы выйти...");
+        Console.ReadKey(true);
+            
+        }
+    }
+}
